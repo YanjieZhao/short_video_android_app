@@ -1,0 +1,62 @@
+[
+    {
+        "merged": "/Users/zhaoyanjie/.gradle/daemon/8.14/com.yanjie.shortvideoapp-debug-43:/layout_activity_login.xml.flat",
+        "source": "/Users/zhaoyanjie/.gradle/daemon/8.14/com.yanjie.shortvideoapp-main-45:/layout/activity_login.xml"
+    },
+    {
+        "merged": "/Users/zhaoyanjie/.gradle/daemon/8.14/com.yanjie.shortvideoapp-debug-43:/mipmap-xxxhdpi_ic_launcher_round.png.flat",
+        "source": "/Users/zhaoyanjie/.gradle/daemon/8.14/com.yanjie.shortvideoapp-main-45:/mipmap-xxxhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "/Users/zhaoyanjie/.gradle/daemon/8.14/com.yanjie.shortvideoapp-debug-43:/layout_item_video_page.xml.flat",
+        "source": "/Users/zhaoyanjie/.gradle/daemon/8.14/com.yanjie.shortvideoapp-main-45:/layout/item_video_page.xml"
+    },
+    {
+        "merged": "/Users/zhaoyanjie/.gradle/daemon/8.14/com.yanjie.shortvideoapp-debug-43:/mipmap-hdpi_ic_launcher.png.flat",
+        "source": "/Users/zhaoyanjie/.gradle/daemon/8.14/com.yanjie.shortvideoapp-main-45:/mipmap-hdpi/ic_launcher.png"
+    },
+    {
+        "merged": "/Users/zhaoyanjie/.gradle/daemon/8.14/com.yanjie.shortvideoapp-debug-43:/mipmap-hdpi_ic_launcher_round.png.flat",
+        "source": "/Users/zhaoyanjie/.gradle/daemon/8.14/com.yanjie.shortvideoapp-main-45:/mipmap-hdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "/Users/zhaoyanjie/.gradle/daemon/8.14/com.yanjie.shortvideoapp-debug-43:/mipmap-mdpi_ic_launcher.png.flat",
+        "source": "/Users/zhaoyanjie/.gradle/daemon/8.14/com.yanjie.shortvideoapp-main-45:/mipmap-mdpi/ic_launcher.png"
+    },
+    {
+        "merged": "/Users/zhaoyanjie/.gradle/daemon/8.14/com.yanjie.shortvideoapp-debug-43:/mipmap-xxhdpi_ic_launcher_round.png.flat",
+        "source": "/Users/zhaoyanjie/.gradle/daemon/8.14/com.yanjie.shortvideoapp-main-45:/mipmap-xxhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "/Users/zhaoyanjie/.gradle/daemon/8.14/com.yanjie.shortvideoapp-debug-43:/mipmap-xhdpi_ic_launcher_round.png.flat",
+        "source": "/Users/zhaoyanjie/.gradle/daemon/8.14/com.yanjie.shortvideoapp-main-45:/mipmap-xhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "/Users/zhaoyanjie/.gradle/daemon/8.14/com.yanjie.shortvideoapp-debug-43:/layout_activity_feed.xml.flat",
+        "source": "/Users/zhaoyanjie/.gradle/daemon/8.14/com.yanjie.shortvideoapp-main-45:/layout/activity_feed.xml"
+    },
+    {
+        "merged": "/Users/zhaoyanjie/.gradle/daemon/8.14/com.yanjie.shortvideoapp-debug-43:/mipmap-xhdpi_ic_launcher.png.flat",
+        "source": "/Users/zhaoyanjie/.gradle/daemon/8.14/com.yanjie.shortvideoapp-main-45:/mipmap-xhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "/Users/zhaoyanjie/.gradle/daemon/8.14/com.yanjie.shortvideoapp-debug-43:/mipmap-mdpi_ic_launcher_round.png.flat",
+        "source": "/Users/zhaoyanjie/.gradle/daemon/8.14/com.yanjie.shortvideoapp-main-45:/mipmap-mdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.yanjie.shortvideoapp-debug-43:/layout_item_video_page.xml.flat",
+        "source": "com.yanjie.shortvideoapp-main-45:/layout/item_video_page.xml"
+    },
+    {
+        "merged": "/Users/zhaoyanjie/.gradle/daemon/8.14/com.yanjie.shortvideoapp-debug-43:/mipmap-xxhdpi_ic_launcher.png.flat",
+        "source": "/Users/zhaoyanjie/.gradle/daemon/8.14/com.yanjie.shortvideoapp-main-45:/mipmap-xxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "/Users/zhaoyanjie/.gradle/daemon/8.14/com.yanjie.shortvideoapp-debug-43:/mipmap-xxxhdpi_ic_launcher.png.flat",
+        "source": "/Users/zhaoyanjie/.gradle/daemon/8.14/com.yanjie.shortvideoapp-main-45:/mipmap-xxxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "/Users/zhaoyanjie/.gradle/daemon/8.14/com.yanjie.shortvideoapp-debug-43:/layout_activity_entry.xml.flat",
+        "source": "/Users/zhaoyanjie/.gradle/daemon/8.14/com.yanjie.shortvideoapp-main-45:/layout/activity_entry.xml"
+    }
+]

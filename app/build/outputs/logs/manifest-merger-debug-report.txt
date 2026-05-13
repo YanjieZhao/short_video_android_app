@@ -1,0 +1,370 @@
+-- Merging decision tree log ---
+manifest
+ADDED from /Users/zhaoyanjie/Projects/TasksManager/short_video_android_app/app/src/main/AndroidManifest.xml:1:1-32:12
+INJECTED from /Users/zhaoyanjie/Projects/TasksManager/short_video_android_app/app/src/main/AndroidManifest.xml:1:1-32:12
+INJECTED from /Users/zhaoyanjie/Projects/TasksManager/short_video_android_app/app/src/main/AndroidManifest.xml:1:1-32:12
+INJECTED from /Users/zhaoyanjie/Projects/TasksManager/short_video_android_app/app/src/main/AndroidManifest.xml:1:1-32:12
+MERGED from [androidx.databinding:viewbinding:8.7.3] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/66ad5e3e451ecf02c721f4a6a13c7ba7/transformed/viewbinding-8.7.3/AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.android.material:material:1.12.0] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/f020cbed3563df5ed3c48b469ac4f35a/transformed/material-1.12.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.constraintlayout:constraintlayout:2.2.1] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/86aee2a6ade32e3333e14500ae995d2f/transformed/constraintlayout-2.2.1/AndroidManifest.xml:2:1-9:12
+MERGED from [androidx.appcompat:appcompat-resources:1.7.0] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/e577955a29fbb16c75b0c9999b082dce/transformed/appcompat-resources-1.7.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.appcompat:appcompat:1.7.0] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/4cf361bfa0f9a167ba7b78ea8945539e/transformed/appcompat-1.7.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.media3:media3-exoplayer:1.5.1] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/047589c52ce484476892700b960874bd/transformed/media3-exoplayer-1.5.1/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.media3:media3-extractor:1.5.1] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/d27a8edc989effe85db0685320bb8974/transformed/media3-extractor-1.5.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.media3:media3-container:1.5.1] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/03c3ea584803ec97032908620be2cee2/transformed/media3-container-1.5.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.media3:media3-datasource:1.5.1] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/2ca8eeeca8332711fde535d83d522b3d/transformed/media3-datasource-1.5.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.media3:media3-decoder:1.5.1] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/d2c5b4148fd0869f9da33d3921e129af/transformed/media3-decoder-1.5.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.media3:media3-database:1.5.1] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/e1b1cd71b1d8baf6360e4c131e43b4d8/transformed/media3-database-1.5.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.media3:media3-common:1.5.1] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/a9a6d962512c50d997ecd28211b10165/transformed/media3-common-1.5.1/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.media3:media3-ui:1.5.1] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/fbc6a709af922d6a3001c26ccd19b01c/transformed/media3-ui-1.5.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.recyclerview:recyclerview:1.3.1] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/646f165f1c24601058576c49d615c638/transformed/recyclerview-1.3.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.viewpager2:viewpager2:1.1.0] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/15dbe84aed84cc01ed10ce11ed1c0865/transformed/viewpager2-1.1.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.swiperefreshlayout:swiperefreshlayout:1.1.0] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/e1a45c19d4858de06d3b339323d001fa/transformed/swiperefreshlayout-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.emoji2:emoji2-views-helper:1.3.0] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/f1ce0a8d2b0d83332d03dd74f48d7ff5/transformed/emoji2-views-helper-1.3.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.emoji2:emoji2:1.3.0] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/c39c5b9d30cce34e49a45e92745aa7c9/transformed/emoji2-1.3.0/AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/18d0450078fa9b955b131878d254e064/transformed/drawerlayout-1.1.1/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/47cf8c7f0c835a08cf2f92e5fbf561fd/transformed/coordinatorlayout-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.transition:transition:1.5.0] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/928be3699d9620f512ba1fcf77351a7a/transformed/transition-1.5.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/80bdc22e1d7025083bf352a3953d225f/transformed/dynamicanimation-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/09f7364dd8c4eed4e986cf6230884f46/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/f9a3813c620b003dbe0462154a94df93/transformed/vectordrawable-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.media:media:1.7.0] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/2b0515417fa01ffac7a069d195e1f349/transformed/media-1.7.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.fragment:fragment:1.5.4] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/6b3b71d74d0c1263cb2263dfc37e8e8a/transformed/fragment-1.5.4/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/f1346b98866d5cbb9c787acbd7bca7c8/transformed/legacy-support-core-utils-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.loader:loader:1.0.0] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/3dbfe61c52546d552bbee5e1e14957d5/transformed/loader-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.viewpager:viewpager:1.0.0] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/224621e07c3466754d4bc26df145ddb2/transformed/viewpager-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.customview:customview:1.1.0] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/c50793cd5879a9fe17cc4c22062051e3/transformed/customview-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.core:core:1.15.0] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/4efbcb547702ce9ff3460896fd4772db/transformed/core-1.15.0/AndroidManifest.xml:17:1-30:12
+MERGED from [androidx.activity:activity-ktx:1.10.1] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/0ce2943f6735c70b2a8b49ee9cc2601b/transformed/activity-ktx-1.10.1/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.activity:activity:1.10.1] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/67cb26dc0e54de8e93b5fb44ef6583f5/transformed/activity-1.10.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/911cb83ebe050e906abd6d2d888d4636/transformed/customview-poolingcontainer-1.0.0/AndroidManifest.xml:17:1-23:12
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/3d0055a2ec892b0c500ea8979b8459f5/transformed/savedstate-ktx-1.2.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.savedstate:savedstate:1.2.1] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/401ea5059505c6cec4552171d8429c60/transformed/savedstate-1.2.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.8.7] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/4275defc3a69784a0ee9e1bdebfbe983/transformed/lifecycle-livedata-core-ktx-2.8.7/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.8.7] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/00ba4d065388a19d3c60041ea9088d85/transformed/lifecycle-viewmodel-2.8.7/AndroidManifest.xml:2:1-5:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.8.7] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/d1b8e1e9c04386eab8be8679870379b0/transformed/lifecycle-viewmodel-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.8.7] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/8028d9ccc1296f67246b3b92b4978fcc/transformed/lifecycle-runtime-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.8.7] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/64547829f72517abc21e45d099e93e88/transformed/lifecycle-livedata-2.8.7/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.8.7] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/11518909e8b05eae3e3419370fbc07d7/transformed/lifecycle-viewmodel-ktx-2.8.7/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.7] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/f6d754cb43b94df781615a1381f4de3e/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.8.7] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/715079f6533e769d63705c448fb51f1f/transformed/lifecycle-livedata-core-2.8.7/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.8.7] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/9f0aba25b9d026ccbbc6bef7ea0b7068/transformed/lifecycle-runtime-ktx-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.8.7] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/3c02c01930dede5cba1db8baf83fe472/transformed/lifecycle-viewmodel-savedstate-2.8.7/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.core:core-ktx:1.15.0] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/b14b338652e4227f0008a94a0941e418/transformed/core-ktx-1.15.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/5b5a487c787f71199cc971b6157517ac/transformed/cursoradapter-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.cardview:cardview:1.0.0] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/2a47505e7713ee7a2e117520a308318e/transformed/cardview-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/0c69d77959fe9637f4cdf1643b1b2a82/transformed/profileinstaller-1.4.0/AndroidManifest.xml:17:1-55:12
+MERGED from [androidx.interpolator:interpolator:1.0.0] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/71d89ab2c06690726bb7214e8e58a48b/transformed/interpolator-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.exifinterface:exifinterface:1.3.6] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/99f34b109f099e14790727bb1004c87d/transformed/exifinterface-1.3.6/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/bbf8ef1cdb55701cad1f53878f991e0c/transformed/startup-runtime-1.1.1/AndroidManifest.xml:17:1-33:12
+MERGED from [androidx.tracing:tracing:1.2.0] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/eeb9e99c8307d5cd66ac43d1ee9ce34d/transformed/tracing-1.2.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/378881e297407c66c6d8453a8b51a8b0/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:17:1-27:12
+MERGED from [androidx.documentfile:documentfile:1.0.0] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/3ea3670f4aa8651b03f3521e06c74861/transformed/documentfile-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/17c20b85980507abe056dd588fb4a37e/transformed/localbroadcastmanager-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.print:print:1.0.0] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/fc3807e1c0ba93cdc62b6bb84e619759/transformed/print-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/a0e726b5434b099885ed458fcea0ec9d/transformed/core-runtime-2.2.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.annotation:annotation-experimental:1.4.1] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/6fc037c22fffc151feba63b41ddffcdb/transformed/annotation-experimental-1.4.1/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.core:core-viewtree:1.0.0] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/7556dee193e6bd79483d82b666279197/transformed/core-viewtree-1.0.0/AndroidManifest.xml:2:1-7:12
+	package
+		INJECTED from /Users/zhaoyanjie/Projects/TasksManager/short_video_android_app/app/src/main/AndroidManifest.xml
+	android:versionName
+		INJECTED from /Users/zhaoyanjie/Projects/TasksManager/short_video_android_app/app/src/main/AndroidManifest.xml
+	android:versionCode
+		INJECTED from /Users/zhaoyanjie/Projects/TasksManager/short_video_android_app/app/src/main/AndroidManifest.xml
+	xmlns:android
+		ADDED from /Users/zhaoyanjie/Projects/TasksManager/short_video_android_app/app/src/main/AndroidManifest.xml:1:11-69
+uses-permission#android.permission.INTERNET
+ADDED from /Users/zhaoyanjie/Projects/TasksManager/short_video_android_app/app/src/main/AndroidManifest.xml:3:5-67
+	android:name
+		ADDED from /Users/zhaoyanjie/Projects/TasksManager/short_video_android_app/app/src/main/AndroidManifest.xml:3:22-64
+application
+ADDED from /Users/zhaoyanjie/Projects/TasksManager/short_video_android_app/app/src/main/AndroidManifest.xml:5:5-30:19
+INJECTED from /Users/zhaoyanjie/Projects/TasksManager/short_video_android_app/app/src/main/AndroidManifest.xml:5:5-30:19
+MERGED from [com.google.android.material:material:1.12.0] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/f020cbed3563df5ed3c48b469ac4f35a/transformed/material-1.12.0/AndroidManifest.xml:22:5-20
+MERGED from [com.google.android.material:material:1.12.0] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/f020cbed3563df5ed3c48b469ac4f35a/transformed/material-1.12.0/AndroidManifest.xml:22:5-20
+MERGED from [androidx.constraintlayout:constraintlayout:2.2.1] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/86aee2a6ade32e3333e14500ae995d2f/transformed/constraintlayout-2.2.1/AndroidManifest.xml:7:5-20
+MERGED from [androidx.constraintlayout:constraintlayout:2.2.1] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/86aee2a6ade32e3333e14500ae995d2f/transformed/constraintlayout-2.2.1/AndroidManifest.xml:7:5-20
+MERGED from [androidx.emoji2:emoji2:1.3.0] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/c39c5b9d30cce34e49a45e92745aa7c9/transformed/emoji2-1.3.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.emoji2:emoji2:1.3.0] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/c39c5b9d30cce34e49a45e92745aa7c9/transformed/emoji2-1.3.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.core:core:1.15.0] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/4efbcb547702ce9ff3460896fd4772db/transformed/core-1.15.0/AndroidManifest.xml:28:5-89
+MERGED from [androidx.core:core:1.15.0] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/4efbcb547702ce9ff3460896fd4772db/transformed/core-1.15.0/AndroidManifest.xml:28:5-89
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.7] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/f6d754cb43b94df781615a1381f4de3e/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.7] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/f6d754cb43b94df781615a1381f4de3e/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/0c69d77959fe9637f4cdf1643b1b2a82/transformed/profileinstaller-1.4.0/AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/0c69d77959fe9637f4cdf1643b1b2a82/transformed/profileinstaller-1.4.0/AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/bbf8ef1cdb55701cad1f53878f991e0c/transformed/startup-runtime-1.1.1/AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/bbf8ef1cdb55701cad1f53878f991e0c/transformed/startup-runtime-1.1.1/AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/378881e297407c66c6d8453a8b51a8b0/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/378881e297407c66c6d8453a8b51a8b0/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:24:5-25:19
+	android:extractNativeLibs
+		INJECTED from /Users/zhaoyanjie/Projects/TasksManager/short_video_android_app/app/src/main/AndroidManifest.xml
+	android:appComponentFactory
+		ADDED from [androidx.core:core:1.15.0] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/4efbcb547702ce9ff3460896fd4772db/transformed/core-1.15.0/AndroidManifest.xml:28:18-86
+	android:supportsRtl
+		ADDED from /Users/zhaoyanjie/Projects/TasksManager/short_video_android_app/app/src/main/AndroidManifest.xml:10:9-35
+	android:label
+		ADDED from /Users/zhaoyanjie/Projects/TasksManager/short_video_android_app/app/src/main/AndroidManifest.xml:8:9-41
+	android:roundIcon
+		ADDED from /Users/zhaoyanjie/Projects/TasksManager/short_video_android_app/app/src/main/AndroidManifest.xml:9:9-54
+	android:icon
+		ADDED from /Users/zhaoyanjie/Projects/TasksManager/short_video_android_app/app/src/main/AndroidManifest.xml:7:9-43
+	android:allowBackup
+		ADDED from /Users/zhaoyanjie/Projects/TasksManager/short_video_android_app/app/src/main/AndroidManifest.xml:6:9-35
+	android:theme
+		ADDED from /Users/zhaoyanjie/Projects/TasksManager/short_video_android_app/app/src/main/AndroidManifest.xml:11:9-51
+	android:usesCleartextTraffic
+		ADDED from /Users/zhaoyanjie/Projects/TasksManager/short_video_android_app/app/src/main/AndroidManifest.xml:12:9-44
+activity#com.yanjie.shortvideoapp.ui.feed.FeedActivity
+ADDED from /Users/zhaoyanjie/Projects/TasksManager/short_video_android_app/app/src/main/AndroidManifest.xml:14:9-16:40
+	android:exported
+		ADDED from /Users/zhaoyanjie/Projects/TasksManager/short_video_android_app/app/src/main/AndroidManifest.xml:16:13-37
+	android:name
+		ADDED from /Users/zhaoyanjie/Projects/TasksManager/short_video_android_app/app/src/main/AndroidManifest.xml:15:13-49
+activity#com.yanjie.shortvideoapp.ui.login.LoginActivity
+ADDED from /Users/zhaoyanjie/Projects/TasksManager/short_video_android_app/app/src/main/AndroidManifest.xml:18:9-20:40
+	android:exported
+		ADDED from /Users/zhaoyanjie/Projects/TasksManager/short_video_android_app/app/src/main/AndroidManifest.xml:20:13-37
+	android:name
+		ADDED from /Users/zhaoyanjie/Projects/TasksManager/short_video_android_app/app/src/main/AndroidManifest.xml:19:13-51
+activity#com.yanjie.shortvideoapp.ui.entry.EntryActivity
+ADDED from /Users/zhaoyanjie/Projects/TasksManager/short_video_android_app/app/src/main/AndroidManifest.xml:22:9-29:20
+	android:exported
+		ADDED from /Users/zhaoyanjie/Projects/TasksManager/short_video_android_app/app/src/main/AndroidManifest.xml:24:13-36
+	android:name
+		ADDED from /Users/zhaoyanjie/Projects/TasksManager/short_video_android_app/app/src/main/AndroidManifest.xml:23:13-51
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from /Users/zhaoyanjie/Projects/TasksManager/short_video_android_app/app/src/main/AndroidManifest.xml:25:13-28:29
+action#android.intent.action.MAIN
+ADDED from /Users/zhaoyanjie/Projects/TasksManager/short_video_android_app/app/src/main/AndroidManifest.xml:26:17-69
+	android:name
+		ADDED from /Users/zhaoyanjie/Projects/TasksManager/short_video_android_app/app/src/main/AndroidManifest.xml:26:25-66
+category#android.intent.category.LAUNCHER
+ADDED from /Users/zhaoyanjie/Projects/TasksManager/short_video_android_app/app/src/main/AndroidManifest.xml:27:17-77
+	android:name
+		ADDED from /Users/zhaoyanjie/Projects/TasksManager/short_video_android_app/app/src/main/AndroidManifest.xml:27:27-74
+uses-sdk
+INJECTED from /Users/zhaoyanjie/Projects/TasksManager/short_video_android_app/app/src/main/AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from /Users/zhaoyanjie/Projects/TasksManager/short_video_android_app/app/src/main/AndroidManifest.xml
+INJECTED from /Users/zhaoyanjie/Projects/TasksManager/short_video_android_app/app/src/main/AndroidManifest.xml
+MERGED from [androidx.databinding:viewbinding:8.7.3] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/66ad5e3e451ecf02c721f4a6a13c7ba7/transformed/viewbinding-8.7.3/AndroidManifest.xml:5:5-44
+MERGED from [androidx.databinding:viewbinding:8.7.3] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/66ad5e3e451ecf02c721f4a6a13c7ba7/transformed/viewbinding-8.7.3/AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.material:material:1.12.0] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/f020cbed3563df5ed3c48b469ac4f35a/transformed/material-1.12.0/AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.material:material:1.12.0] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/f020cbed3563df5ed3c48b469ac4f35a/transformed/material-1.12.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.constraintlayout:constraintlayout:2.2.1] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/86aee2a6ade32e3333e14500ae995d2f/transformed/constraintlayout-2.2.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.constraintlayout:constraintlayout:2.2.1] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/86aee2a6ade32e3333e14500ae995d2f/transformed/constraintlayout-2.2.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat-resources:1.7.0] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/e577955a29fbb16c75b0c9999b082dce/transformed/appcompat-resources-1.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat-resources:1.7.0] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/e577955a29fbb16c75b0c9999b082dce/transformed/appcompat-resources-1.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat:1.7.0] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/4cf361bfa0f9a167ba7b78ea8945539e/transformed/appcompat-1.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat:1.7.0] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/4cf361bfa0f9a167ba7b78ea8945539e/transformed/appcompat-1.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.media3:media3-exoplayer:1.5.1] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/047589c52ce484476892700b960874bd/transformed/media3-exoplayer-1.5.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.media3:media3-exoplayer:1.5.1] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/047589c52ce484476892700b960874bd/transformed/media3-exoplayer-1.5.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.media3:media3-extractor:1.5.1] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/d27a8edc989effe85db0685320bb8974/transformed/media3-extractor-1.5.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.media3:media3-extractor:1.5.1] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/d27a8edc989effe85db0685320bb8974/transformed/media3-extractor-1.5.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.media3:media3-container:1.5.1] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/03c3ea584803ec97032908620be2cee2/transformed/media3-container-1.5.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.media3:media3-container:1.5.1] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/03c3ea584803ec97032908620be2cee2/transformed/media3-container-1.5.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.media3:media3-datasource:1.5.1] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/2ca8eeeca8332711fde535d83d522b3d/transformed/media3-datasource-1.5.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.media3:media3-datasource:1.5.1] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/2ca8eeeca8332711fde535d83d522b3d/transformed/media3-datasource-1.5.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.media3:media3-decoder:1.5.1] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/d2c5b4148fd0869f9da33d3921e129af/transformed/media3-decoder-1.5.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.media3:media3-decoder:1.5.1] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/d2c5b4148fd0869f9da33d3921e129af/transformed/media3-decoder-1.5.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.media3:media3-database:1.5.1] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/e1b1cd71b1d8baf6360e4c131e43b4d8/transformed/media3-database-1.5.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.media3:media3-database:1.5.1] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/e1b1cd71b1d8baf6360e4c131e43b4d8/transformed/media3-database-1.5.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.media3:media3-common:1.5.1] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/a9a6d962512c50d997ecd28211b10165/transformed/media3-common-1.5.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.media3:media3-common:1.5.1] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/a9a6d962512c50d997ecd28211b10165/transformed/media3-common-1.5.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.media3:media3-ui:1.5.1] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/fbc6a709af922d6a3001c26ccd19b01c/transformed/media3-ui-1.5.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.media3:media3-ui:1.5.1] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/fbc6a709af922d6a3001c26ccd19b01c/transformed/media3-ui-1.5.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.recyclerview:recyclerview:1.3.1] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/646f165f1c24601058576c49d615c638/transformed/recyclerview-1.3.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.recyclerview:recyclerview:1.3.1] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/646f165f1c24601058576c49d615c638/transformed/recyclerview-1.3.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager2:viewpager2:1.1.0] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/15dbe84aed84cc01ed10ce11ed1c0865/transformed/viewpager2-1.1.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.viewpager2:viewpager2:1.1.0] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/15dbe84aed84cc01ed10ce11ed1c0865/transformed/viewpager2-1.1.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.swiperefreshlayout:swiperefreshlayout:1.1.0] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/e1a45c19d4858de06d3b339323d001fa/transformed/swiperefreshlayout-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.swiperefreshlayout:swiperefreshlayout:1.1.0] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/e1a45c19d4858de06d3b339323d001fa/transformed/swiperefreshlayout-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.emoji2:emoji2-views-helper:1.3.0] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/f1ce0a8d2b0d83332d03dd74f48d7ff5/transformed/emoji2-views-helper-1.3.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2-views-helper:1.3.0] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/f1ce0a8d2b0d83332d03dd74f48d7ff5/transformed/emoji2-views-helper-1.3.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2:1.3.0] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/c39c5b9d30cce34e49a45e92745aa7c9/transformed/emoji2-1.3.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.emoji2:emoji2:1.3.0] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/c39c5b9d30cce34e49a45e92745aa7c9/transformed/emoji2-1.3.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/18d0450078fa9b955b131878d254e064/transformed/drawerlayout-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/18d0450078fa9b955b131878d254e064/transformed/drawerlayout-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/47cf8c7f0c835a08cf2f92e5fbf561fd/transformed/coordinatorlayout-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/47cf8c7f0c835a08cf2f92e5fbf561fd/transformed/coordinatorlayout-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.transition:transition:1.5.0] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/928be3699d9620f512ba1fcf77351a7a/transformed/transition-1.5.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.transition:transition:1.5.0] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/928be3699d9620f512ba1fcf77351a7a/transformed/transition-1.5.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/80bdc22e1d7025083bf352a3953d225f/transformed/dynamicanimation-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/80bdc22e1d7025083bf352a3953d225f/transformed/dynamicanimation-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/09f7364dd8c4eed4e986cf6230884f46/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/09f7364dd8c4eed4e986cf6230884f46/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/f9a3813c620b003dbe0462154a94df93/transformed/vectordrawable-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/f9a3813c620b003dbe0462154a94df93/transformed/vectordrawable-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.media:media:1.7.0] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/2b0515417fa01ffac7a069d195e1f349/transformed/media-1.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.media:media:1.7.0] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/2b0515417fa01ffac7a069d195e1f349/transformed/media-1.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.fragment:fragment:1.5.4] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/6b3b71d74d0c1263cb2263dfc37e8e8a/transformed/fragment-1.5.4/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.fragment:fragment:1.5.4] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/6b3b71d74d0c1263cb2263dfc37e8e8a/transformed/fragment-1.5.4/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/f1346b98866d5cbb9c787acbd7bca7c8/transformed/legacy-support-core-utils-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/f1346b98866d5cbb9c787acbd7bca7c8/transformed/legacy-support-core-utils-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/3dbfe61c52546d552bbee5e1e14957d5/transformed/loader-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/3dbfe61c52546d552bbee5e1e14957d5/transformed/loader-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/224621e07c3466754d4bc26df145ddb2/transformed/viewpager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/224621e07c3466754d4bc26df145ddb2/transformed/viewpager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview:1.1.0] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/c50793cd5879a9fe17cc4c22062051e3/transformed/customview-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.customview:customview:1.1.0] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/c50793cd5879a9fe17cc4c22062051e3/transformed/customview-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.core:core:1.15.0] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/4efbcb547702ce9ff3460896fd4772db/transformed/core-1.15.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.15.0] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/4efbcb547702ce9ff3460896fd4772db/transformed/core-1.15.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity-ktx:1.10.1] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/0ce2943f6735c70b2a8b49ee9cc2601b/transformed/activity-ktx-1.10.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-ktx:1.10.1] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/0ce2943f6735c70b2a8b49ee9cc2601b/transformed/activity-ktx-1.10.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity:1.10.1] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/67cb26dc0e54de8e93b5fb44ef6583f5/transformed/activity-1.10.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity:1.10.1] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/67cb26dc0e54de8e93b5fb44ef6583f5/transformed/activity-1.10.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/911cb83ebe050e906abd6d2d888d4636/transformed/customview-poolingcontainer-1.0.0/AndroidManifest.xml:20:5-21:38
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/911cb83ebe050e906abd6d2d888d4636/transformed/customview-poolingcontainer-1.0.0/AndroidManifest.xml:20:5-21:38
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/3d0055a2ec892b0c500ea8979b8459f5/transformed/savedstate-ktx-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/3d0055a2ec892b0c500ea8979b8459f5/transformed/savedstate-ktx-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/401ea5059505c6cec4552171d8429c60/transformed/savedstate-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/401ea5059505c6cec4552171d8429c60/transformed/savedstate-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.8.7] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/4275defc3a69784a0ee9e1bdebfbe983/transformed/lifecycle-livedata-core-ktx-2.8.7/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.8.7] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/4275defc3a69784a0ee9e1bdebfbe983/transformed/lifecycle-livedata-core-ktx-2.8.7/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.8.7] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/00ba4d065388a19d3c60041ea9088d85/transformed/lifecycle-viewmodel-2.8.7/AndroidManifest.xml:4:5-43
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.8.7] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/00ba4d065388a19d3c60041ea9088d85/transformed/lifecycle-viewmodel-2.8.7/AndroidManifest.xml:4:5-43
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.8.7] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/d1b8e1e9c04386eab8be8679870379b0/transformed/lifecycle-viewmodel-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-android:2.8.7] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/d1b8e1e9c04386eab8be8679870379b0/transformed/lifecycle-viewmodel-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.8.7] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/8028d9ccc1296f67246b3b92b4978fcc/transformed/lifecycle-runtime-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-android:2.8.7] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/8028d9ccc1296f67246b3b92b4978fcc/transformed/lifecycle-runtime-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.8.7] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/64547829f72517abc21e45d099e93e88/transformed/lifecycle-livedata-2.8.7/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.8.7] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/64547829f72517abc21e45d099e93e88/transformed/lifecycle-livedata-2.8.7/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.8.7] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/11518909e8b05eae3e3419370fbc07d7/transformed/lifecycle-viewmodel-ktx-2.8.7/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.8.7] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/11518909e8b05eae3e3419370fbc07d7/transformed/lifecycle-viewmodel-ktx-2.8.7/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.7] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/f6d754cb43b94df781615a1381f4de3e/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.7] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/f6d754cb43b94df781615a1381f4de3e/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.8.7] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/715079f6533e769d63705c448fb51f1f/transformed/lifecycle-livedata-core-2.8.7/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.8.7] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/715079f6533e769d63705c448fb51f1f/transformed/lifecycle-livedata-core-2.8.7/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.8.7] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/9f0aba25b9d026ccbbc6bef7ea0b7068/transformed/lifecycle-runtime-ktx-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx-android:2.8.7] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/9f0aba25b9d026ccbbc6bef7ea0b7068/transformed/lifecycle-runtime-ktx-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.8.7] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/3c02c01930dede5cba1db8baf83fe472/transformed/lifecycle-viewmodel-savedstate-2.8.7/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.8.7] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/3c02c01930dede5cba1db8baf83fe472/transformed/lifecycle-viewmodel-savedstate-2.8.7/AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core-ktx:1.15.0] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/b14b338652e4227f0008a94a0941e418/transformed/core-ktx-1.15.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-ktx:1.15.0] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/b14b338652e4227f0008a94a0941e418/transformed/core-ktx-1.15.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/5b5a487c787f71199cc971b6157517ac/transformed/cursoradapter-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/5b5a487c787f71199cc971b6157517ac/transformed/cursoradapter-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.cardview:cardview:1.0.0] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/2a47505e7713ee7a2e117520a308318e/transformed/cardview-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.cardview:cardview:1.0.0] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/2a47505e7713ee7a2e117520a308318e/transformed/cardview-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/0c69d77959fe9637f4cdf1643b1b2a82/transformed/profileinstaller-1.4.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/0c69d77959fe9637f4cdf1643b1b2a82/transformed/profileinstaller-1.4.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/71d89ab2c06690726bb7214e8e58a48b/transformed/interpolator-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/71d89ab2c06690726bb7214e8e58a48b/transformed/interpolator-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.exifinterface:exifinterface:1.3.6] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/99f34b109f099e14790727bb1004c87d/transformed/exifinterface-1.3.6/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.exifinterface:exifinterface:1.3.6] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/99f34b109f099e14790727bb1004c87d/transformed/exifinterface-1.3.6/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/bbf8ef1cdb55701cad1f53878f991e0c/transformed/startup-runtime-1.1.1/AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/bbf8ef1cdb55701cad1f53878f991e0c/transformed/startup-runtime-1.1.1/AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.tracing:tracing:1.2.0] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/eeb9e99c8307d5cd66ac43d1ee9ce34d/transformed/tracing-1.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.tracing:tracing:1.2.0] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/eeb9e99c8307d5cd66ac43d1ee9ce34d/transformed/tracing-1.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/378881e297407c66c6d8453a8b51a8b0/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/378881e297407c66c6d8453a8b51a8b0/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.documentfile:documentfile:1.0.0] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/3ea3670f4aa8651b03f3521e06c74861/transformed/documentfile-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.documentfile:documentfile:1.0.0] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/3ea3670f4aa8651b03f3521e06c74861/transformed/documentfile-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/17c20b85980507abe056dd588fb4a37e/transformed/localbroadcastmanager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/17c20b85980507abe056dd588fb4a37e/transformed/localbroadcastmanager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/fc3807e1c0ba93cdc62b6bb84e619759/transformed/print-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/fc3807e1c0ba93cdc62b6bb84e619759/transformed/print-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/a0e726b5434b099885ed458fcea0ec9d/transformed/core-runtime-2.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/a0e726b5434b099885ed458fcea0ec9d/transformed/core-runtime-2.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.1] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/6fc037c22fffc151feba63b41ddffcdb/transformed/annotation-experimental-1.4.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.1] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/6fc037c22fffc151feba63b41ddffcdb/transformed/annotation-experimental-1.4.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-viewtree:1.0.0] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/7556dee193e6bd79483d82b666279197/transformed/core-viewtree-1.0.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-viewtree:1.0.0] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/7556dee193e6bd79483d82b666279197/transformed/core-viewtree-1.0.0/AndroidManifest.xml:5:5-44
+	android:targetSdkVersion
+		INJECTED from /Users/zhaoyanjie/Projects/TasksManager/short_video_android_app/app/src/main/AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from /Users/zhaoyanjie/Projects/TasksManager/short_video_android_app/app/src/main/AndroidManifest.xml
+uses-permission#android.permission.ACCESS_NETWORK_STATE
+ADDED from [androidx.media3:media3-exoplayer:1.5.1] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/047589c52ce484476892700b960874bd/transformed/media3-exoplayer-1.5.1/AndroidManifest.xml:22:5-79
+MERGED from [androidx.media3:media3-common:1.5.1] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/a9a6d962512c50d997ecd28211b10165/transformed/media3-common-1.5.1/AndroidManifest.xml:22:5-79
+MERGED from [androidx.media3:media3-common:1.5.1] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/a9a6d962512c50d997ecd28211b10165/transformed/media3-common-1.5.1/AndroidManifest.xml:22:5-79
+	android:name
+		ADDED from [androidx.media3:media3-exoplayer:1.5.1] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/047589c52ce484476892700b960874bd/transformed/media3-exoplayer-1.5.1/AndroidManifest.xml:22:22-76
+provider#androidx.startup.InitializationProvider
+ADDED from [androidx.emoji2:emoji2:1.3.0] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/c39c5b9d30cce34e49a45e92745aa7c9/transformed/emoji2-1.3.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.7] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/f6d754cb43b94df781615a1381f4de3e/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.8.7] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/f6d754cb43b94df781615a1381f4de3e/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/0c69d77959fe9637f4cdf1643b1b2a82/transformed/profileinstaller-1.4.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/0c69d77959fe9637f4cdf1643b1b2a82/transformed/profileinstaller-1.4.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/bbf8ef1cdb55701cad1f53878f991e0c/transformed/startup-runtime-1.1.1/AndroidManifest.xml:26:9-30:34
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/bbf8ef1cdb55701cad1f53878f991e0c/transformed/startup-runtime-1.1.1/AndroidManifest.xml:26:9-30:34
+	tools:node
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/c39c5b9d30cce34e49a45e92745aa7c9/transformed/emoji2-1.3.0/AndroidManifest.xml:28:13-31
+	android:authorities
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/c39c5b9d30cce34e49a45e92745aa7c9/transformed/emoji2-1.3.0/AndroidManifest.xml:26:13-68
+	android:exported
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/c39c5b9d30cce34e49a45e92745aa7c9/transformed/emoji2-1.3.0/AndroidManifest.xml:27:13-37
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/c39c5b9d30cce34e49a45e92745aa7c9/transformed/emoji2-1.3.0/AndroidManifest.xml:25:13-67
+meta-data#androidx.emoji2.text.EmojiCompatInitializer
+ADDED from [androidx.emoji2:emoji2:1.3.0] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/c39c5b9d30cce34e49a45e92745aa7c9/transformed/emoji2-1.3.0/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/c39c5b9d30cce34e49a45e92745aa7c9/transformed/emoji2-1.3.0/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/c39c5b9d30cce34e49a45e92745aa7c9/transformed/emoji2-1.3.0/AndroidManifest.xml:30:17-75
+permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.15.0] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/4efbcb547702ce9ff3460896fd4772db/transformed/core-1.15.0/AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.15.0] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/4efbcb547702ce9ff3460896fd4772db/transformed/core-1.15.0/AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.15.0] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/4efbcb547702ce9ff3460896fd4772db/transformed/core-1.15.0/AndroidManifest.xml:23:9-81
+permission#com.yanjie.shortvideoapp.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.15.0] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/4efbcb547702ce9ff3460896fd4772db/transformed/core-1.15.0/AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.15.0] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/4efbcb547702ce9ff3460896fd4772db/transformed/core-1.15.0/AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.15.0] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/4efbcb547702ce9ff3460896fd4772db/transformed/core-1.15.0/AndroidManifest.xml:23:9-81
+uses-permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.15.0] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/4efbcb547702ce9ff3460896fd4772db/transformed/core-1.15.0/AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.15.0] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/4efbcb547702ce9ff3460896fd4772db/transformed/core-1.15.0/AndroidManifest.xml:26:22-94
+uses-permission#com.yanjie.shortvideoapp.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.15.0] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/4efbcb547702ce9ff3460896fd4772db/transformed/core-1.15.0/AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.15.0] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/4efbcb547702ce9ff3460896fd4772db/transformed/core-1.15.0/AndroidManifest.xml:26:22-94
+meta-data#androidx.lifecycle.ProcessLifecycleInitializer
+ADDED from [androidx.lifecycle:lifecycle-process:2.8.7] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/f6d754cb43b94df781615a1381f4de3e/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.lifecycle:lifecycle-process:2.8.7] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/f6d754cb43b94df781615a1381f4de3e/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.lifecycle:lifecycle-process:2.8.7] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/f6d754cb43b94df781615a1381f4de3e/transformed/lifecycle-process-2.8.7/AndroidManifest.xml:30:17-78
+meta-data#androidx.profileinstaller.ProfileInstallerInitializer
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/0c69d77959fe9637f4cdf1643b1b2a82/transformed/profileinstaller-1.4.0/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/0c69d77959fe9637f4cdf1643b1b2a82/transformed/profileinstaller-1.4.0/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/0c69d77959fe9637f4cdf1643b1b2a82/transformed/profileinstaller-1.4.0/AndroidManifest.xml:30:17-85
+receiver#androidx.profileinstaller.ProfileInstallReceiver
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/0c69d77959fe9637f4cdf1643b1b2a82/transformed/profileinstaller-1.4.0/AndroidManifest.xml:34:9-52:20
+	android:enabled
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/0c69d77959fe9637f4cdf1643b1b2a82/transformed/profileinstaller-1.4.0/AndroidManifest.xml:37:13-35
+	android:exported
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/0c69d77959fe9637f4cdf1643b1b2a82/transformed/profileinstaller-1.4.0/AndroidManifest.xml:38:13-36
+	android:permission
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/0c69d77959fe9637f4cdf1643b1b2a82/transformed/profileinstaller-1.4.0/AndroidManifest.xml:39:13-57
+	android:directBootAware
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/0c69d77959fe9637f4cdf1643b1b2a82/transformed/profileinstaller-1.4.0/AndroidManifest.xml:36:13-44
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/0c69d77959fe9637f4cdf1643b1b2a82/transformed/profileinstaller-1.4.0/AndroidManifest.xml:35:13-76
+intent-filter#action:name:androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/0c69d77959fe9637f4cdf1643b1b2a82/transformed/profileinstaller-1.4.0/AndroidManifest.xml:40:13-42:29
+action#androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/0c69d77959fe9637f4cdf1643b1b2a82/transformed/profileinstaller-1.4.0/AndroidManifest.xml:41:17-91
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/0c69d77959fe9637f4cdf1643b1b2a82/transformed/profileinstaller-1.4.0/AndroidManifest.xml:41:25-88
+intent-filter#action:name:androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/0c69d77959fe9637f4cdf1643b1b2a82/transformed/profileinstaller-1.4.0/AndroidManifest.xml:43:13-45:29
+action#androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/0c69d77959fe9637f4cdf1643b1b2a82/transformed/profileinstaller-1.4.0/AndroidManifest.xml:44:17-85
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/0c69d77959fe9637f4cdf1643b1b2a82/transformed/profileinstaller-1.4.0/AndroidManifest.xml:44:25-82
+intent-filter#action:name:androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/0c69d77959fe9637f4cdf1643b1b2a82/transformed/profileinstaller-1.4.0/AndroidManifest.xml:46:13-48:29
+action#androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/0c69d77959fe9637f4cdf1643b1b2a82/transformed/profileinstaller-1.4.0/AndroidManifest.xml:47:17-88
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/0c69d77959fe9637f4cdf1643b1b2a82/transformed/profileinstaller-1.4.0/AndroidManifest.xml:47:25-85
+intent-filter#action:name:androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/0c69d77959fe9637f4cdf1643b1b2a82/transformed/profileinstaller-1.4.0/AndroidManifest.xml:49:13-51:29
+action#androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/0c69d77959fe9637f4cdf1643b1b2a82/transformed/profileinstaller-1.4.0/AndroidManifest.xml:50:17-95
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] /Users/zhaoyanjie/.gradle/caches/8.14/transforms/0c69d77959fe9637f4cdf1643b1b2a82/transformed/profileinstaller-1.4.0/AndroidManifest.xml:50:25-92

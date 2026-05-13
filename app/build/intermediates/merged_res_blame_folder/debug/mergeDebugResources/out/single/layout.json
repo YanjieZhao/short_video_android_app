@@ -1,0 +1,22 @@
+[
+    {
+        "merged": "/Users/zhaoyanjie/.gradle/daemon/8.14/com.yanjie.shortvideoapp-mergeDebugResources-42:/layout/activity_feed.xml",
+        "source": "/Users/zhaoyanjie/.gradle/daemon/8.14/com.yanjie.shortvideoapp-main-45:/layout/activity_feed.xml"
+    },
+    {
+        "merged": "/Users/zhaoyanjie/.gradle/daemon/8.14/com.yanjie.shortvideoapp-mergeDebugResources-42:/layout/item_video_page.xml",
+        "source": "/Users/zhaoyanjie/.gradle/daemon/8.14/com.yanjie.shortvideoapp-main-45:/layout/item_video_page.xml"
+    },
+    {
+        "merged": "/Users/zhaoyanjie/.gradle/daemon/8.14/com.yanjie.shortvideoapp-mergeDebugResources-42:/layout/activity_entry.xml",
+        "source": "/Users/zhaoyanjie/.gradle/daemon/8.14/com.yanjie.shortvideoapp-main-45:/layout/activity_entry.xml"
+    },
+    {
+        "merged": "com.yanjie.shortvideoapp-mergeDebugResources-42:/layout/item_video_page.xml",
+        "source": "com.yanjie.shortvideoapp-main-45:/layout/item_video_page.xml"
+    },
+    {
+        "merged": "/Users/zhaoyanjie/.gradle/daemon/8.14/com.yanjie.shortvideoapp-mergeDebugResources-42:/layout/activity_login.xml",
+        "source": "/Users/zhaoyanjie/.gradle/daemon/8.14/com.yanjie.shortvideoapp-main-45:/layout/activity_login.xml"
+    }
+]
